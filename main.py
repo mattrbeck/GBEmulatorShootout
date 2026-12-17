@@ -162,6 +162,12 @@ EMULATOR_SPECS = [
         'name': "GSE",
         'url': "https://github.com/CasualPokePlayer/GSE",
     },
+    {
+        'factory': lambda: _new_instance("emulators.dingbat", "Dingbat"),
+        'keywords': ["dingbat"],
+        'name': "dingbat",
+        'url': "https://github.com/mattrbeck/dingbat",
+    },
 ]
 
 
